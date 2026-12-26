@@ -5,9 +5,9 @@
 
 Summary:		Video player built with Qt/QML on top of libmpv
 Name:	haruna
-Version:		1.8.1
+Version:		1.9.1
 Release:		%{?gitdate:0.%{gitdate}.}5
-License:		CC-BY-4.0, BSD-3 Clause, GPL-3.0-or-later and WTFPL
+License:		CC-BY-4.0, BSD-3-Clause, GPL-3.0-or-later and WTFPL
 Group:	Video
 Url:	https://invent.kde.org/multimedia/haruna
 Source0:	https://invent.kde.org/multimedia/haruna/-/archive/%{?gitdate:%{gitbranch}}%{!?gitdate:v%{version}}/%{name}-%{?gitdate:%{gitbranchd}}%{!?gitdate:v%{version}}.tar.bz2
@@ -18,7 +18,7 @@ BuildRequires: make
 BuildRequires: yt-dlp
 BuildRequires: cmake(ECM)
 BuildRequires: cmake(Breeze) >= 6.0.0
-BuildRequires: cmake(KF6ColorScheme) >= 6.10.0
+BuildRequires: cmake(KF6ColorScheme) >= 6.24.0
 BuildRequires: cmake(KF6Config)
 BuildRequires: cmake(KF6CoreAddons)
 BuildRequires: cmake(KF6Crash)
@@ -41,7 +41,7 @@ BuildRequires: cmake(Qt6QuickControls2)
 BuildRequires: cmake(Qt6Sql)
 BuildRequires: cmake(Qt6ShaderTools)
 BuildRequires: cmake(Qt6Widgets)
-BuildRequires: openmp-devel
+#BuildRequires: openmp-devel
 BuildRequires: pkgconfig(gl)
 BuildRequires: pkgconfig(libavcodec)
 BuildRequires: pkgconfig(libavformat)
